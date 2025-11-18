@@ -41,15 +41,12 @@ public class Main {
             } while (!done);
             result=SafeInput.getYNConfirm(in, "Are you sure you want to quit?");
             display(myArrList);
-
-
         }while(!result);
-
     }
     public static void display(ArrayList<String> MyArrList){
-                System.out.println("There are currently "+MyArrList.size()+" grades in the list");
-                for(int i=0;i<MyArrList.size();i++){
-                    System.out.println("Item "+ (i)+ ": "+MyArrList.get(i));
+        System.out.println("There are currently "+MyArrList.size()+" grades in the list");
+        for(int i=0;i<MyArrList.size();i++){
+            System.out.println("Item "+ (i)+ ": "+MyArrList.get(i));
         }
     }
 }
